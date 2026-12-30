@@ -20,12 +20,14 @@ The portfolio presents Mason Meyer's systems analysis, solutions delivery, and e
 - `src/App.css` owns theme tokens, responsive layout, interaction, and motion.
 - `src/common/ThemeContext.jsx` owns the persisted light/dark preference.
 - `public/og.png` provides the site-specific social sharing preview.
+- `src/assets/cv.pdf` holds the current supplied resume. Both resume links use the same Vite-managed asset; the download link supplies the filename `Mason-Meyer-Resume.pdf`.
 
 This intentionally small structure keeps content edits straightforward and avoids component abstraction that would not improve maintainability at the site's current scale.
 
 ## Content principles
 
 - Use outcomes only when supported by the resume or project documentation.
+- Keep employment titles and dates aligned with the current resume, and distinguish certifications in progress from completed credentials.
 - Describe individual contribution explicitly on collaborative work.
 - Keep technical projects separate from future systems-analysis case studies.
 - Prefer a small number of substantive case studies over a broad project gallery.
