@@ -129,7 +129,7 @@ function App() {
             <a href='#work'>Projects</a>
             <a href='#experience'>Experience</a>
             <a href='#contact'>Contact</a>
-            <a className='resumeLink' href={resume} target='_blank'>
+            <a className='resumeLink' href={resume} target='_blank' rel='noreferrer'>
               Resume <HiArrowUpRight aria-hidden='true' />
             </a>
             <button
@@ -154,7 +154,7 @@ function App() {
             <div className='heroCopy'>
               <p className='eyebrow statusLine'>
                 <span className='statusDot' aria-hidden='true' />
-                {profile.role} · {profile.availability}
+                {profile.role}
               </p>
               <h1 id='hero-title'>{profile.headline}</h1>
               <p className='heroLead'>{profile.introduction}</p>
@@ -236,7 +236,7 @@ function App() {
                 implementation details to the people, processes, and outcomes
                 each system supports.
               </p>
-              <a className='textLink' href={resume} download>
+              <a className='textLink' href={resume} download='Mason-Meyer-Resume.pdf'>
                 Download resume <HiArrowDownTray aria-hidden='true' />
               </a>
             </div>
